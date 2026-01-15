@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  background: #0b0b0b;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  max-width: 420px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.cover {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 22px;
+  letter-spacing: 2px;
+  margin: 10px 0 5px;
+}
+
+h2 {
+  font-size: 16px;
+  opacity: 0.7;
+  margin-bottom: 15px;
+}
+
+.release {
+  color: #1db954;
+  font-size: 14px;
+}
+
+.countdown {
+  margin: 20px 0;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+.btn {
+  display: block;
+  padding: 14px;
+  margin: 10px 0;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+.spotify {
+  background: #1db954;
+  color: #000;
+}
+
+.apple {
+  background: #111;
+  border: 1px solid #444;
+  color: #fff;
+}
+
+.footer {
+  margin-top: 30px;
+  font-size: 12px;
+  opacity: 0.5;
+}
