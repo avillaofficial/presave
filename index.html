@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>I Don't Wanna Talk — AVILLA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <img src="capa.jpg" class="cover" alt="I Don't Wanna Talk">
+
+    <h1>I DON'T WANNA TALK</h1>
+    <h2>AVILLA</h2>
+
+    <p class="release">
+      Available <strong>January 30th</strong>
+    </p>
+
+    <div id="countdown" class="countdown"></div>
+
+    <a class="btn spotify" href="https://hypeddit.com/SEU_LINK" target="_blank">
+      Pre-save no Spotify
+    </a>
+
+    <a class="btn apple" href="https://hypeddit.com/SEU_LINK" target="_blank">
+      Pre-add no Apple Music
+    </a>
+
+    <p class="footer">Be the first to hear it</p>
+
+  </div>
+
+<script>
+const releaseDate = new Date("2026-01-30T08:03:00").getTime();
+
+setInterval(() => {
+  const now = new Date().getTime();
+  const diff = releaseDate - now;
+
+  if (diff < 0) {
+    document.getElementById("countdown").innerHTML = "OUT NOW";
+    return;
+  }
+
+  const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+  const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+  const m = Math.floor((diff / (1000 * 60)) % 60);
+  const s = Math.floor((diff / 1000) % 60);
+
+  document.getElementById("countdown").innerHTML =
+    `${d}d ${h}h ${m}m ${s}s`;
+}, 1000);
+</script>
+
+</body>
+</html>
